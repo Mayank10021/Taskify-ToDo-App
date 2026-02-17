@@ -44,7 +44,8 @@ todo-list-master/
     └── favicon.ico    # App icon
 
 ```
-##🚀 Getting Started
+# 🚀 Getting Started
+
 ## 1. Clone the Repository
 git clone https://github.com/yourusername/ToDo-List-WebApp.git
 cd ToDo-List-WebApp
